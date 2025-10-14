@@ -18,7 +18,7 @@ public class KafkaProducerServiceImpl implements KafkaProducerService {
     private final String topicName;
 
     public KafkaProducerServiceImpl(KafkaTemplate<String, String> kafkaTemplate,
-                                @Value("${app.kafka.topic-name:FalloCadenaDeFrio}") String topicName) {
+                                @Value("${app.kafka.topic-name:FallaCadenaDeFrio}") String topicName) {
         this.kafkaTemplate = kafkaTemplate;
         this.topicName = topicName;
     }
