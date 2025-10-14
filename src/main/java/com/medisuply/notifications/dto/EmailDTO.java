@@ -18,4 +18,6 @@ public class EmailDTO {
     private String phone;
 
     private String contentPhone;
+
+
 }
