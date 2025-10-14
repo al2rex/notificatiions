@@ -5,11 +5,12 @@ import com.medisuply.notifications.service.KafkaProducerService;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;
+
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
 @RestController
-@RequestMapping("/eventos")
+@RequestMapping("/events")
 public class EventoController {
     private final KafkaProducerService kafkaProducerService;
 
@@ -17,7 +18,7 @@ public class EventoController {
         this.kafkaProducerService = kafkaProducerService;
     }
 
-    @PostMapping("/fallo-cadena-frio")
+    @PostMapping("/fallo/cadenafrio")
     public ResponseEntity<String> generarEvento(@RequestBody EventoDTO eventoDTO) {
         kafkaProducerService.enviarEvento(eventoDTO);
         return ResponseEntity.ok("Evento enviado al topic FalloCadenaDeFrio");
