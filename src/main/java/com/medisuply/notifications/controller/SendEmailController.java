@@ -3,7 +3,6 @@ package com.medisuply.notifications.controller;
 import com.medisuply.notifications.dto.EmailDTO;
 import com.medisuply.notifications.service.SendEmailService;
 import lombok.RequiredArgsConstructor;
-import org.springframework.dao.DataAccessException;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
