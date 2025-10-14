@@ -3,14 +3,11 @@ package com.medisuply.notifications.controller;
 import com.medisuply.notifications.dto.EventoDTO;
 import com.medisuply.notifications.service.KafkaProducerService;
 import org.springframework.http.ResponseEntity;
-import org.springframework.web.bind.annotation.PostMapping;
-import org.springframework.web.bind.annotation.RequestBody;
-
-import org.springframework.web.bind.annotation.RequestMapping;
-import org.springframework.web.bind.annotation.RestController;
+import org.springframework.web.bind.annotation.*;
 
 @RestController
 @RequestMapping("/events")
+@CrossOrigin(origins = "*")
 public class EventoController {
     private final KafkaProducerService kafkaProducerService;
 

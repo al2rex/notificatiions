@@ -21,6 +21,7 @@ public class SendEmailController {
     @PostMapping("/email")
     public ResponseEntity<?> sendEmailNotificacion(@RequestBody EmailDTO emailDTO){
         Map<String, Object> response = new HashMap<>();
+        System.out.println("probando imagen aldo");
         try {
             sendEmailService.sendEmail(emailDTO);
         } catch (Exception e) {
@@ -30,7 +31,7 @@ public class SendEmailController {
             return new ResponseEntity<Map<String, Object>>(response, HttpStatus.INTERNAL_SERVER_ERROR);
         }
 
-        response.put("mensaje", "notificacion enviiada con exito");
+        response.put("mensaje", "notificacion enviada con exito - event");
         return new ResponseEntity<Map<String, Object>>(response, HttpStatus.OK);
     }
 }
